@@ -1,0 +1,13 @@
+[Unit]
+Description=Raspberry Pi Shutdown Button Monitor
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/pi/PiZeroDashCam/shutdown_button.py
+Restart=on-failure
+RestartSec=5
+User=root
+
+[Install]
+WantedBy=multi-user.target
